@@ -1,0 +1,10 @@
+OrbitWeather · 像素天气钟
+Original software and pixel art © 2026 Sniper-WHL, MIT. See OrbitWeather-MIT.txt.
+
+Open-Meteo — https://open-meteo.com/ — CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Forecast fields are rounded, WMO conditions localized, wind converted into speed categories, and times displayed in Asia/Shanghai.
+The free weather API is for non-commercial use. See https://open-meteo.com/en/terms
+
+Fusion Pixel Font — https://github.com/TakWolf/fusion-pixel-font
+SIL OFL 1.1. See OFL.txt and the LICENSES directory.

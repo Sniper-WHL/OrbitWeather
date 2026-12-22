@@ -1,0 +1,12 @@
+<resources>
+  <item name="weather_info" type="id" />
+  <style name="Coast" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowBackground">#13264c</item>
+    <item name="android:fontFamily">sans</item>
+    <item name="android:colorAccent">#ffbd61</item>
+    <item name="android:navigationBarColor">#00000000</item>
+    <item name="android:statusBarColor">#00000000</item>
+  </style>
+</resources>
